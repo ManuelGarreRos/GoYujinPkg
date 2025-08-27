@@ -1,4 +1,4 @@
-module github.com/mgrdesarrollo/goyujin-pkg
+module github.com/ManuelGarreRos/GoYujinPkg
 
 go 1.21
 

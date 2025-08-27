@@ -21,7 +21,7 @@ A flexible and performant audit logging package for Go applications with automat
 ## Installation
 
 ```bash
-go get github.com/tuempresa/goyujin
+go get github.com/manuelgarreros/goyujin
 ```
 
 ## Quick Start
@@ -34,7 +34,7 @@ package main
 import (
     "context"
     "log"
-    "github.com/tuempresa/goyujin"
+    "github.com/manuelgarreros/goyujin"
 )
 
 func main() {
@@ -74,10 +74,6 @@ defer logger.Close()
 ### Gin
 
 ```go
-import (
-    "github.com/gin-gonic/gin"
-    "github.com/tuempresa/goyujin"
-)
 
 func main() {
     logger := goyujin.MustNew()
@@ -98,10 +94,6 @@ func main() {
 ### Echo
 
 ```go
-import (
-    "github.com/labstack/echo/v4"
-    "github.com/tuempresa/goyujin"
-)
 
 func main() {
     logger := goyujin.MustNew()
@@ -121,10 +113,6 @@ func main() {
 ### Standard HTTP
 
 ```go
-import (
-    "net/http"
-    "github.com/tuempresa/goyujin"
-)
 
 func main() {
     logger := goyujin.MustNew()
@@ -143,10 +131,6 @@ func main() {
 ### Chi
 
 ```go
-import (
-    "github.com/go-chi/chi/v5"
-    "github.com/tuempresa/goyujin"
-)
 
 func main() {
     logger := goyujin.MustNew()
@@ -294,6 +278,7 @@ If you're migrating from direct file logging:
 ```go
 // Before
 file.WriteString(fmt.Sprintf("%s|%s|%d\n", time.Now(), userID, statusCode))
+
 
 // After
 logger.Log(ctx, goyujin.Entry{
